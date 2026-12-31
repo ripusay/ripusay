@@ -1,4 +1,4 @@
-# Hi, I'm Ripusa 👋
+# Hi, I'm Ripusay 👋
 
 **Machine Learning Engineer & Data Scientist** focused on Deep Learning, LLMs, and applied AI systems.
 
