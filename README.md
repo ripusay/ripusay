@@ -8,5 +8,7 @@
 ### Featured Repositories
 - [llm-rag-eval-starter](https://github.com/Ripusa/llm-rag-eval-starter) — Minimal RAG pipeline with retrieval evaluation metrics
 - [pytorch-training-blueprint](https://github.com/Ripusa/pytorch-training-blueprint) — Reproducible PyTorch training & validation loop
+- [applied-ml-benchmarks](https://github.com/ripusay/applied-ml-benchmarks) — Baseline tabular ML model benchmarks and evaluation metrics
+
 
 
